@@ -1,0 +1,1 @@
+Place your Kaggle CSV here and rename it to car_details.csv\n
